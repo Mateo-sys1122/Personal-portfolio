@@ -65,6 +65,7 @@ article, #contact p { margin-bottom: 20px; }
 article ul { margin: 0 0 12px 20px; }
 
 /* hero section*/
+<<<<<<< HEAD
 #home { display: flex; align-items: center; justify-content: space-between; gap: 48px; min-height: 88vh; }
 #home .intro { max-width: 52ch; }
 #home h2 { font-size: 1.4rem; color: var(--accent); margin-bottom: 20px; }
@@ -75,6 +76,44 @@ img {
     border-radius: 150px 150px 0 0;
     border: 1px solid var(--accent);
     padding: 10px;
+=======
+#home {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    min-height: 88vh;
+}
+#home .intro { max-width: 52ch; }
+#home h2 { font-size: 1.4rem; color: var(--accent); margin-bottom: 20px; }
+#home .intro h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+#home .intro h2::after {
+    margin: 12px 0 0;
+}
+.portrait-frame {
+    width: min(300px, 100%);
+    aspect-ratio: 3 / 4;
+    border-radius: 150px 150px 0 0;
+    border: 1px solid var(--accent);
+    padding: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 40%;
+    transform: scale(1.15);
+    border-radius: 140px 140px 0 0;
+    border: none;
+    padding: 0;
+>>>>>>> cb14de1 (Update portfolio with CSS, JavaScript, and LinkedIn fix)
 }
 
 /* icons of languages */
